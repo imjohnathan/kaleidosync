@@ -1,4 +1,4 @@
-import { handleNowPlaying } from "../../server/spotify";
+import { handleNowPlaying } from "../../server/spotify.js";
 
 export async function GET(request: Request): Promise<Response> {
   try {
