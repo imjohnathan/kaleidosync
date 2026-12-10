@@ -1,4 +1,4 @@
-import { handleCallback } from "../../server/spotify";
+import { handleCallback } from "../../server/spotify.js";
 
 export async function GET(request: Request): Promise<Response> {
   try {

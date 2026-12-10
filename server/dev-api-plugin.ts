@@ -1,6 +1,6 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
 import type { Plugin } from "vite";
-import { handleAuth, handleCallback, handleNowPlaying, handleRefresh, LOCAL_REDIRECT_URI } from "./spotify";
+import { handleAuth, handleCallback, handleNowPlaying, handleRefresh, LOCAL_REDIRECT_URI } from "./spotify.js";
 
 type Handler = (request: Request) => Promise<Response>;
 

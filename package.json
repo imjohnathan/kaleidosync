@@ -25,6 +25,7 @@
     "vue": "3.5.17"
   },
   "devDependencies": {
+    "@types/node": "^22.20.7",
     "@types/three": "0.173.0",
     "@vitejs/plugin-vue": "^5.2.4",
     "sass": "1.89.1",

@@ -1,4 +1,4 @@
-import { handleRefresh } from "../../server/spotify";
+import { handleRefresh } from "../../server/spotify.js";
 
 export async function POST(request: Request): Promise<Response> {
   try {

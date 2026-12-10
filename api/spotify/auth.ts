@@ -1,4 +1,4 @@
-import { handleAuth } from "../../server/spotify";
+import { handleAuth } from "../../server/spotify.js";
 
 export async function GET(request: Request): Promise<Response> {
   try {
