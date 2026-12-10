@@ -21,10 +21,11 @@
 <script setup lang="ts">
 import { ref, onMounted, watch } from "vue";
 import { useMagicKeys } from "@vueuse/core";
-import { View, useSources, useViewport, useUI, useSketches, parseQueryString, TrackDisplay } from "@wearesage/vue";
+import { View, useSources, useViewport, useUI, useSketches, TrackDisplay } from "@wearesage/vue";
 import { Menu, AudioSources } from "../components";
 import { useRouter } from "@wearesage/vue";
 import { AudioSource, RadioParadiseStation } from "@wearesage/shared";
+import { consumeSpotifyConnected } from "../spotify-return";
 
 const router = useRouter();
 const viewport = useViewport();
@@ -40,9 +41,7 @@ const forceHideTimeout = ref<any>(null);
 const MOUSE_TIMEOUT = 2000;
 
 onMounted(async () => {
-  const queryParams = parseQueryString();
-
-  if (queryParams.spotify === "connected") {
+  if (consumeSpotifyConnected()) {
     sources.selectSource(AudioSource.SPOTIFY);
     router.cleanQuery("spotify");
     closeSources();
